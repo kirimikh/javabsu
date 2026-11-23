@@ -1,10 +1,3 @@
-/* Лабораторная работа 8, вариант 9 в разделах А и C.
- * А9: определить, сколько раз повторяется каждое слово текста.
- * C9: выровнять текст по левому краю, разбивая его на строки заданной
- * максимальной длины. Слово, не помещающееся в строку, перенести.
- * Решить обе задачи методами String и средствами Stream.
- * Обязательно использовать регулярные выражения.
- */
 package io.github.kirimikh.texttasks;
 
 import java.io.IOException;
@@ -15,9 +8,6 @@ import io.github.kirimikh.texttasks.io.TextFileReader;
 import io.github.kirimikh.texttasks.service.LeftAlignFormatter;
 import io.github.kirimikh.texttasks.service.WordCounter;
 
-/**
- * Lab 8, tasks A9 and C9: String and Stream solutions with regular expressions.
- */
 public final class Main {
     private static final Logger LOGGER = LogManager.getLogger(Main.class);
 

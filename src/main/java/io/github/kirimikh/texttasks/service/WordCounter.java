@@ -6,9 +6,6 @@ import java.util.Map;
 import java.util.TreeMap;
 import java.util.stream.Collectors;
 
-/**
- * A9: count words ignoring case; punctuation and digits are word separators.
- */
 public final class WordCounter {
     private static final String SEPARATORS = "[^\\p{L}\\p{M}]+";
 

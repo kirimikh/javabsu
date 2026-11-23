@@ -6,9 +6,6 @@ import java.util.regex.MatchResult;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
-/**
- * C9: wrap whole words, separating words by one space and lines by a newline.
- */
 public final class LeftAlignFormatter {
     private static final Pattern WORD = Pattern.compile("(?U)\\S+");
 
