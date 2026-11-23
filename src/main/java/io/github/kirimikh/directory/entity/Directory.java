@@ -3,9 +3,6 @@ package io.github.kirimikh.directory.entity;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Lab 5, task 9: a directory stores metadata through a non-static inner class.
- */
 public final class Directory {
     private final String path;
     private final List<FileEntry> files = new ArrayList<>();

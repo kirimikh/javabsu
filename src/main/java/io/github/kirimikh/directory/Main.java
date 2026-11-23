@@ -1,8 +1,3 @@
-/* Лабораторная работа 5, вариант 9.
- * Создать класс Директория с внутренним классом, с помощью объектов
- * которого можно хранить информацию о файлах.
- * Использовать внутренний класс и продемонстрировать анонимный класс.
- */
 package io.github.kirimikh.directory;
 
 import java.util.Comparator;
@@ -10,9 +5,6 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import io.github.kirimikh.directory.entity.Directory;
 
-/**
- * Lab 5, variant 9: an inner class and an anonymous Comparator implementation.
- */
 public final class Main {
     private static final Logger LOGGER = LogManager.getLogger(Main.class);
 
