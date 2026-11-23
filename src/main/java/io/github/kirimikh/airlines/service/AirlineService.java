@@ -15,17 +15,20 @@ public class AirlineService {
     }
 
     public long totalCarryingCapacity(Airline airline) {
-        return airline.getFleet().stream().mapToLong(Plane::getCarryingCapacity).sum();
+        return airline.getFleet().stream().mapToLong(Plane::getCarryingCapacity)
+                .sum();
     }
 
     public List<Plane> sortByFlightRange(Airline airline) {
-        return airline.getFleet().stream().sorted(new FlightRangeComparator()).toList();
+        return airline.getFleet().stream().sorted(new FlightRangeComparator())
+                .toList();
     }
 
-    /** Both bounds are inclusive; consumption is measured in kg/h. */
-    public List<Plane> findByFuelConsumption(Airline airline, int minimum, int maximum) {
+    public List<Plane> findByFuelConsumption(Airline airline, int minimum,
+            int maximum) {
         if (minimum < 0 || maximum < minimum) {
-            throw new IllegalArgumentException("Expected 0 <= minimum <= maximum");
+            throw new IllegalArgumentException(
+                    "Expected 0 <= minimum <= maximum");
         }
         return airline.getFleet().stream()
                 .filter(plane -> plane.getFuelConsumption() >= minimum
