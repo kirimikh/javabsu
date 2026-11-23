@@ -3,7 +3,6 @@ package io.github.kirimikh.textbook.entity;
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** A whitespace-delimited token: a word, its punctuation, or a code token. */
 public record Lexeme(List<TextComponent> parts) implements TextComponent {
     public Lexeme {
         parts = List.copyOf(parts);

@@ -5,7 +5,6 @@ import java.util.Comparator;
 import java.util.Locale;
 import io.github.kirimikh.textbook.entity.Word;
 
-/** Compare letter frequency first, then alphabetical order ignoring case. */
 public final class WordLetterComparator implements Comparator<Word> {
     private final int letter;
     private final Collator alphabet = Collator

@@ -1,10 +1,3 @@
-/* Лабораторная работа 9, вариант 9.
- * Прочитать текст учебника по программированию из файла, разобрать
- * на символы, слова, лексемы, предложения и абзацы.
- * Слова сортировать по возрастанию количества заданной буквы,
- * при равенстве — по алфавиту. Результат записать в текстовый файл.
- * Табуляции и последовательности пробелов заменять одним пробелом.
- */
 package io.github.kirimikh.textbook;
 
 import java.io.IOException;
@@ -17,9 +10,6 @@ import io.github.kirimikh.textbook.io.TextFileWriter;
 import io.github.kirimikh.textbook.parser.TextParser;
 import io.github.kirimikh.textbook.service.TextSortingService;
 
-/**
- * Lab 9, task 9: parse a textbook into objects, sort words, and write a file.
- */
 public final class Main {
     private static final Logger LOGGER = LogManager.getLogger(Main.class);
 
